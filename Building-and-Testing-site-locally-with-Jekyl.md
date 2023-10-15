@@ -9,11 +9,12 @@
 - install [Bundler](https://bundler.io/)
    - `gem install jekyll bundler`
 
+# Testing:
 
 * `bundle exec jekyll serve --trace`
 * http://localhost:4000
 
-# Update
+# Update:
 
 * ` bundle update`
 * `gem update`
